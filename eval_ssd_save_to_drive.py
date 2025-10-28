@@ -1,41 +1,6 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Sep  2 11:11:50 2025
-
-@author: ArVrStudent
-"""
 
 # 09_eval_ssd_save_to_drive.py
-"""
-Run SSD over a full split and SAVE side-by-side panels (GT vs Predictions) to Google Drive.
 
-Outputs (under --out_root, e.g., /content/drive/MyDrive/ssd_val_vis):
-  - all/IMG_<key>.png           (LEFT: GT only; RIGHT: TP/FP/FN with scores)
-  - success/IMG_<key>.png       (meets success rule)
-  - low_or_none/IMG_<key>.png   (fails success rule)
-  - per_image_report.csv        (image_key, #gt, #pred, TP, FP, FN, recall_img, bucket)
-  - summary.txt
-
-Colors:
-  - GT (left panel): CYAN
-  - TP (right panel): GREEN (with "TP <score>")
-  - FP (right panel): RED   (with "FP <score>")
-  - FN (right panel): YELLOW (with "FN")
-
-Success rule (per image):
-  recall_img >= --success_recall_thr  AND  TP >= --min_tp
-
-Usage example:
-  python 09_eval_ssd_save_to_drive.py \
-    --weights /content/drive/MyDrive/gtsdb_voc/ssd512_vgg16_gtsdb.pth \
-    --split test \
-    --batch 8 \
-    --score_thresh 0.25 \
-    --iou 0.5 \
-    --success_recall_thr 0.5 \
-    --min_tp 1 \
-    --out_root /content/drive/MyDrive/ssd_val_vis
-"""
 
 import argparse
 from pathlib import Path
