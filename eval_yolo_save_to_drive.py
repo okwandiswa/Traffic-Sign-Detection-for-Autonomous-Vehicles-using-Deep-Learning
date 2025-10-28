@@ -1,34 +1,5 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Sep  2 12:20:42 2025
-
-@author: ArVrStudent
-"""
-
 # 09_eval_yolo_save_to_drive.py
-"""
-YOLOv8 evaluation with visual evidence (side-by-side GT vs Predictions) saved to Google Drive.
 
-Outputs under --out_root (e.g., /content/drive/MyDrive/yolo_val_vis):
-  - all/IMG_<name>.png           (LEFT: GT (cyan) | RIGHT: TP green (score), FP red (score), FN yellow)
-  - success/IMG_<name>.png       (meets per-image success rule)
-  - low_or_none/IMG_<name>.png   (fails success rule)
-  - per_image_report.csv         (image_name, #gt, #pred, TP, FP, FN, recall_img, bucket)
-  - summary.txt                  (dataset paths, thresholds, global P/R/F1 and counts)
-
-Usage:
-  python 09_eval_yolo_save_to_drive.py \
-    --weights runs_yolo/gtsdb_yolov8n/weights/best.pt \
-    --data /content/drive/MyDrive/gtsdb_yolo/gtsdb_yolo.yaml \
-    --split val \
-    --imgsz 512 \
-    --conf 0.25 \
-    --iou 0.5 \
-    --device 0 \
-    --success_recall_thr 0.5 \
-    --min_tp 1 \
-    --out_root /content/drive/MyDrive/yolo_val_vis
-"""
 
 import argparse
 from pathlib import Path

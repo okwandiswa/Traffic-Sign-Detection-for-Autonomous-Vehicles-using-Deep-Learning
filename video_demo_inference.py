@@ -8,15 +8,6 @@ Created on Fri Aug 29 15:00:45 2025
 # 07_video_infer_yolov8.py
 """
 Run YOLOv8 inference on a video (or webcam) and save an annotated MP4.
-
-Examples:
-  # From a video file
-  python 07_video_infer_yolov8.py --weights runs_yolo/gtsdb_yolov8n/weights/best.pt \
-      --source /content/input.mp4 --out_dir runs_yolo/video_pred --conf 0.25 --imgsz 512 --device 0
-
-  # From webcam (index 0)
-  python 07_video_infer_yolov8.py --weights runs_yolo/gtsdb_yolov8n/weights/best.pt \
-      --source 0 --out_dir runs_yolo/video_pred --conf 0.25 --imgsz 512 --device 0 --show
 """
 
 import argparse
