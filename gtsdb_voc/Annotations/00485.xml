@@ -1,0 +1,1 @@
+<annotation><folder>JPEGImages</folder><filename>00485.jpg</filename><size><width>512</width><height>512</height><depth>3</depth></size><object><name>traffic_sign</name><bndbox><xmin>76</xmin><ymin>241</ymin><xmax>105</xmax><ymax>291</ymax></bndbox></object></annotation>

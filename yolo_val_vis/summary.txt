@@ -1,0 +1,20 @@
+==== YOLOv8 Validation Visual Report ====
+Split:                val
+Dataset images dir:   /content/drive/MyDrive/gtsdb_yolo/images/val
+Dataset labels dir:   /content/drive/MyDrive/gtsdb_yolo/labels/val
+imgsz:                512
+score threshold:      0.25
+IoU (matching):       0.5
+Success rule:         recall_img >= 0.5 and TP >= 1
+
+GT boxes total:       361
+Pred boxes total:     402
+TP: 345  FP: 57  FN: 16
+Precision:            0.8582
+Recall:               0.9557
+F1-score:             0.9043
+
+Saved ALL panels:     /content/drive/MyDrive/yolo_val_vis/all
+Saved SUCCESS:        /content/drive/MyDrive/yolo_val_vis/success
+Saved LOW/None:       /content/drive/MyDrive/yolo_val_vis/low_or_none
+Per-image CSV:        /content/drive/MyDrive/yolo_val_vis/per_image_report.csv
