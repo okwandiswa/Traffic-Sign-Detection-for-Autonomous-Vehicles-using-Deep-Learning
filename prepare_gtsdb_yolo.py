@@ -20,8 +20,6 @@ Deterministic split for GTSDB -> YOLOv8 (single class: traffic_sign), mimicking 
 
 Notes:
 - All traffic sign categories are collapsed to class 0 ("traffic_sign").
-- Optional square resize (e.g., 512) before saving JPG; label boxes are scaled consistently.
-- This split can yield very sparse validation positives depending on dataset ordering.
 """
 
 import argparse
