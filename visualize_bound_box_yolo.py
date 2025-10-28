@@ -8,18 +8,6 @@ Created on Fri Aug 29 13:28:41 2025
 # 05_visualize_yolo_labels.py
 """
 Overlay YOLO-format labels (class cx cy w h in [0,1]) onto images and save previews.
-
-Usage (example):
-  python 05_visualize_yolo_labels.py \
-    --root /content/gtsdb_yolo \
-    --split val \
-    --n 24 \
-    --out /content/yolo_previews
-
-Assumes a YOLO dataset layout:
-  <root>/
-    images/<split>/*.jpg
-    labels/<split>/*.txt
 """
 
 import argparse
